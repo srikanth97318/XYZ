@@ -1,0 +1,1 @@
+Sanitized Codex JSONL snapshot for this checkout. Opaque encrypted payloads and account identifiers were redacted. Snapshot was taken before hosted session closure; it omits the final assistant response and final archive verification call, which are recorded in the adjacent log.txt.
